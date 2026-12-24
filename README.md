@@ -3,7 +3,7 @@
     <source media="(max-width: 600px) and (prefers-color-scheme:light)" srcset="assets/hero-phone-light.svg">
     <source media="(max-width: 600px)" srcset="assets/hero-phone-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-    <img src="assets/hero-dark.svg" width="840" alt="Tawwab Naitey, full-stack and AI developer. I build web apps with AI features, using React, TypeScript and Python. Student in India, open to internships. A portrait drawn in red squares.">
+    <img src="assets/hero-dark.svg" width="840" alt="Tawwab Naitey, full-stack and AI developer. I build web apps with AI features, using React, TypeScript and Python. Student in India, open to internships. A code window types out my studies, tools and projects, one line at a time.">
   </picture>
 </p>
 
@@ -23,7 +23,7 @@ I'm studying for a B.E. in Computer Science (AI and Machine Learning), graduatin
 </p>
 
 <p align="center">
-  <a href="https://github.com/tawwabgit/ResumeCraft"><picture><source media="(prefers-color-scheme: light)" srcset="assets/resumecraft-light.svg"><img src="assets/resumecraft-dark.svg" width="412" alt="ResumeCraft, my own project: a resume builder with a live preview and A4 PDF download. It runs fully in the browser. React, Vite, Tailwind CSS and jsPDF. Opens the code."></picture></a>
+  <a href="https://tawwabgit.github.io/ResumeCraft/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/resumecraft-light.svg"><img src="assets/resumecraft-dark.svg" width="412" alt="ResumeCraft, my own project: a resume builder with a live preview and A4 PDF download. It runs fully in the browser. React, Vite, Tailwind CSS and jsPDF. Opens the live app."></picture></a>
   <a href="https://github.com/ABUBAK3R-K/Capstone-Project"><picture><source media="(prefers-color-scheme: light)" srcset="assets/cityguide-light.svg"><img src="assets/cityguide-dark.svg" width="412" alt="CityGuide, college capstone by a team of 4: an Android app to find local places, report civic issues and book services. With the team, I worked on recommendations, booking screens and the research paper. React Native, FastAPI and scikit-learn. Opens the code."></picture></a>
 </p>
 
