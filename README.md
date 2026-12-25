@@ -52,3 +52,12 @@ I'm studying for a B.E. in Computer Science (AI and Machine Learning), graduatin
 <p align="center">
   <a href="https://www.linkedin.com/in/tawwab-naitey-7a53472bb"><picture><source media="(prefers-color-scheme: light)" srcset="assets/linkedin-light.svg"><img src="assets/linkedin-dark.svg" width="278" alt="Connect with me on LinkedIn"></picture></a>
 </p>
+
+<p align="center">
+  <a href="https://tawwabnaitey.xyz"><picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme:light)" srcset="assets/portfolio-phone-light.svg">
+    <source media="(max-width: 600px)" srcset="assets/portfolio-phone-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/portfolio-light.svg">
+    <img src="assets/portfolio-dark.svg" width="840" alt="A QR code inside a red cricket ball with a stitched seam, next to a wicket. Scan it or click it to open my portfolio at tawwabnaitey.xyz.">
+  </picture></a>
+</p>
